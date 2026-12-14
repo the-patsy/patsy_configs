@@ -50,4 +50,7 @@
     fsType = "btrfs";
     options = [ "defaults" "nofail" ];
   };
+
+  #Power limit
+  services.lact.enable = true;
 } 
